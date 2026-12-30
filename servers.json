@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "servers": [
+    {
+      "name": "V2Ray 1",
+      "type": "v2ray",
+      "config": "vless://PUT-YOUR-CONFIG-HERE"
+    },
+    {
+      "name": "SSH 1",
+      "type": "ssh",
+      "host": "server.example.com",
+      "port": 22,
+      "username": "user",
+      "password": "pass",
+      "sni": "example.com",
+      "payload": "GET / HTTP/1.1[crlf]Host: example.com[crlf][crlf]"
+    },
+    {
+      "name": "SSL 1",
+      "type": "ssl",
+      "host": "server.example.com",
+      "port": 443,
+      "sni": "example.com"
+    },
+    {
+      "name": "UDP 1",
+      "type": "udp",
+      "host": "server.example.com",
+      "port": 7300
+    },
+    {
+      "name": "SlowDNS 1",
+      "type": "slowdns",
+      "dns": "8.8.8.8",
+      "nameserver": "ns.example.com",
+      "publicKey": "PUT-YOUR-KEY-HERE"
+    }
+  ]
+}
